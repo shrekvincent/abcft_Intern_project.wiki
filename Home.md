@@ -28,12 +28,12 @@ http也称为超文本传输协议（hypertext transfer protocol）
       <ol>有序列表
   5.   在CSS中关于定位的内容是：position:relative | absolute | static | fixed 
 work-one总结：
-    link,链接外部样式表，在head中
-    svg？？svg嵌入html的方法，联网；已有svg文件的嵌入方法
-    内联元素转换为块元素：display:bolck;
-    rem单位是根元素(html)的font-size
-   ！important确定最高优先级
-   flex-wrap:规定灵活的项目在必要的时候拆行或拆列
+1. * *     link,链接外部样式表，在head中
+1. * *     svg？？svg嵌入html的方法，联网；已有svg文件的嵌入方法
+1. * *     内联元素转换为块元素：display:bolck;
+1. * *     rem单位是根元素(html)的font-size
+1. * *    ！important确定最高优先级
+1. * *    flex-wrap:规定灵活的项目在必要的时候拆行或拆列
 
 
 
