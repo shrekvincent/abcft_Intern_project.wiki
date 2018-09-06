@@ -11,7 +11,7 @@ Welcome to the abcft_Intern_project wiki!
 ### * [jq](https://github.com/shrekvincent/abcft_Intern_project/wiki/Jquery)
 ### ***
 
-### * [es6.0](https://github.com/shrekvincent/abcft_Intern_project/wiki/HTML%E3%80%81CSS)
+### * [es6.0](https://github.com/shrekvincent/abcft_Intern_project/wiki/EMCA-Script-6.0)
 ### ***
 
 ### * [react](https://github.com/shrekvincent/abcft_Intern_project/wiki/HTML%E3%80%81CSS)
