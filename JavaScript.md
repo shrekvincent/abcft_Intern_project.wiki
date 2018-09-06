@@ -118,3 +118,4 @@ var reg = /ab/g;
 var str = "abababab";
 console.log(reg.exec(str));
 console.log(reg.exec(str));
+console.log(reg.exec(str));
