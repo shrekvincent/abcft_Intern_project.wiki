@@ -66,3 +66,55 @@ JavaScript语言精粹：
     当一个函数被保存为对象的一个属性时，称它为一个方法；
     函数可以访问它被创建时所处的上下文环境，这被称为闭包；
 
+### 正则表达式：
+对于引号、转意符号\自身语法的消除；
+\n 换行
+\r 行结束
+\t table 一般四个空格
+正则表达式的作用：匹配特殊字符或有特殊搭配原则的字符的最佳选择。
+两种创建方式：
+    直接量；
+    new RegExp();推荐用直接量
+直接量的方式：
+var reg = /abc/i; ignoreCase忽略大小写 
+     属性：i g m 忽略大小写 全局匹配  m多行匹配
+     方法： reg.test() str.match()
+
+var str = "abcd";
+    reg.test(str); //true
+new 的方式：
+var str = 'abcd';
+var reg = new RegExp("abc", "m");
+或者
+var reg = new RegExp(reg)
+表达式：
+`var reg = /[1234567890][1234567890][1234567890]/g;
+var str = "121313131313fdsffdfdfdfj";
+`
+尖角号^ 在[]中表示非，子啊//中表示打头，（）数学括号
+
+元字符：             \d === [0-9]  \D ===[^\d]
+                    \s === 空白字符：\n \f \t \r 
+                                         \v 空格
+                    \S === [^\s]
+                    \b 单词边界
+                    \B 非单词边界
+var reg = /\w/g; // \w ===[0-9A-z_] \W === [^\w]
+unicode编码： \u0000  \u0affff  \u101abe
+              \u010000 -\u01ffff
+              \u020000 - \u02ffff
+量词：
+n+ {1, }
+n* {0, }
+n? {0,1}
+n{x} {X}
+n{x,y} {x,y}
+n{x, } {x, }
+
+var reg = /\w+/g;
+var str = "abc"
+reg.exec() //
+var reg = /ab/g;
+var str = "abababab";
+console.log(reg.exec(str));
+console.log(reg.exec(str));
