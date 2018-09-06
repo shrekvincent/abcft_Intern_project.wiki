@@ -5,7 +5,7 @@ Welcome to the abcft_Intern_project wiki!
 ### * [html css](https://github.com/shrekvincent/abcft_Intern_project/wiki/HTML%E3%80%81CSS)
 ### ***
 
-### * [js](https://github.com/shrekvincent/abcft_Intern_project/wiki/HTML%E3%80%81CSS)
+### * [js](https://github.com/shrekvincent/abcft_Intern_project/wiki/JavaScript)
 ### ***
 
 ### * [jq](https://github.com/shrekvincent/abcft_Intern_project/wiki/HTML%E3%80%81CSS)
