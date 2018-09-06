@@ -3,8 +3,7 @@
     1.JavaScript中标识符必须以字母、下划线或美元开始。（可以使用非英语或数字符号来写标识符）
     2.JavaScript中除了数字、字符串、布尔值、null和undefined之外的就是对象了。对象（object）是属性（property）的集合，每个属性都由“名/值对”构成。
     3.JavaScript中的所有数字均用浮点数值表示
-    4.break语句跳出循环后，回继续执行该循环之后的代码，continue语句中断循环中的迭代，如果出现了指定的条件，然后继续循环中的下一个迭代。
-        continue语句只能用在循环中，break语句只能用在循环或switch中，通过标签引用，break语句可用于跳出任何JavaScript代码块。
+    4.break语句跳出循环后，回继续执行该循环之后的代码，continue语句中断循环中的迭代，如果出现了指定的条件，然后继续循环中的下一个迭代。continue语句只能用在循环中，break语句只能用在循环或switch中，通过标签引用，break语句可用于跳出任何JavaScript代码块。
     5.JavaScript 能够改变页面中的所有 HTML 元素
     JavaScript 能够改变页面中的所有 HTML 属性
     JavaScript 能够改变页面中的所有 CSS 样式
@@ -27,14 +26,12 @@
     13.JavaScript库:JQuesy,Prototype,Mootools
        prototype是一种库，提供用于执行常见web任务的简单API(应用程序接口Application Programming Interface)
        CDN（Content Delivery Network）是包含可分享代码库的服务器网络。
-HTML DOM:DOM（Document Object Model）文档对象模型的缩写，html dom 定义了所有html元素的对象和属性，以及访问他们的方法，换言之，html dom是关于
-         如何获取、修改、添加或删除html元素的标准。
-        节点、字段、事件、属性、文档
+HTML DOM:DOM（Document Object Model）文档对象模型的缩写，html dom 定义了所有html元素的对象和属性，以及访问他们的方法，换言之，html dom是关于如何获取、修改、添加或删除html元素的标准。
+
 JQuery库包含以下特性：
     HTML元素选取，HTML元素操作，CSS操作，HTML事件函数，JavaScript特效和动画，HTML DOM 遍历和修改，AJAX,Utilities
     基础语法:$(selector).action()
-    jQuery规范：把所有代码置于事件处理函数中，把所有事件处理函数置于文档就绪事件处理器中，把jQuery代码置于单独的.js文件中，如果存在名称冲突，
-                则重命名jQuery库 var jq=jQuery.noConflict()
+    jQuery规范：把所有代码置于事件处理函数中，把所有事件处理函数置于文档就绪事件处理器中，把jQuery代码置于单独的.js文件中，如果存在名称冲突，则重命名jQuery库 var jq=jQuery.noConflict()
     animate()方法几乎可以操作所有CSS属性，不过必须使用驼峰命名法，paddingLeft而不是padding-left;同时，色彩动画并不包含在核心jQuery库中；
     toggle对应show或者hide;
     chaining允许我们在一条语句中允许多个jQuery方法（在相同的元素上）
