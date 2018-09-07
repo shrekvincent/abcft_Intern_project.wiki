@@ -92,3 +92,8 @@
         *map()的实例是{key:value}结构，但不同于object.
             map结构的实例有以下属性和操作方法
             （1）size属性;(2)set(key,value);(3)get(key);(4)has(key);(5)delete(key);(6)clear()
+#  父组件通过props给子组件传递数据，子组件通过调用父组件传给它的函数给父组件传递数据。
+   在React中，数据是自顶向下单向流动的，即从父组件到子组件。
+   在React组件的开发实现中，我们并不会用到ReactDom，只有在顶层组件以及由于React模型所限制而不得不操作dom的时候，才会使用它。
+   ReactDom中的API非常少，只有findDOMNode、unmountComponentAtNode和render；
+findDOMNode：当组件被渲染到DOM中后，findDOMNode返回该组件实例相应的DOM节点。它可以获取表单的value以及用于dom的测量；
