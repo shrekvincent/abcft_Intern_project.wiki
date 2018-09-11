@@ -97,3 +97,5 @@
    在React组件的开发实现中，我们并不会用到ReactDom，只有在顶层组件以及由于React模型所限制而不得不操作dom的时候，才会使用它。
    ReactDom中的API非常少，只有findDOMNode、unmountComponentAtNode和render；
 findDOMNode：当组件被渲染到DOM中后，findDOMNode返回该组件实例相应的DOM节点。它可以获取表单的value以及用于dom的测量；
+
+*在React组件中，代码重用主要是通过组合而不是继承来实现
