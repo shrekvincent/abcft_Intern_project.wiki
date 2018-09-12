@@ -12,6 +12,6 @@ DML:
 * drop table：删除表
 * create index：创建索引
 * drop index：删除索引
-SQL SELECT### 
+### SQL SELECT
 语法： SELECT 列表名称 FROM 表名称
 
