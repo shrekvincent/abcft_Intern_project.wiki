@@ -206,7 +206,7 @@ static，是position属性的默认值，也就是无特殊定位，遵循html�
 fixed，是相对于浏览器窗口进行定位，不随页面的上下翻动而移动，比如固定在页面末端的二维码等
 absolute，它是相对于它的第一个父元素进行定位，如果你想让这个div#demo 里的一个字div#sub相对于#demo定位在#demo定位在右上角的某个地方，应该给#demo相对定位，#sub绝对定位。此时，它的第一个父元素就是 id=demo的div；否则它的父元素就是body，这样它的位置在页面中保持不变，但是随着页面移动会发生变化。
 relative relative 是相对于自己来定位的，相对于其正常位置进行定位。例如：#demo {position: relative; top:-50px;},这时#demo会在相对于它原来的位置上移50px。
-给出一个数据如何去掉重复的项？
+### 给出一个数据如何去掉重复的项？
 方法一：
 var arr = [1,3,4,54,3,6,7,8,34,3,3]
 var arr = ['a', 'b', 'b', 'c', 'c', 'f', 'f', 'e']
@@ -237,6 +237,12 @@ Array.prototype.unique = function () {
 var arr = ['a','b','d','d','d','f'];
 var r = arr.unique();
 console.log(r);
-js 如何实现继承？
+### js 如何实现继承？
 实现方法：对象冒充，及call（） apply（）
 原型链方法：js中每个对象均有一个隐藏的_protp_属性，一个实例化对象的_proto_属性指向其类的prototype方法，而这个prototype方法又可以被赋值成一个实例化对象，这个对象的_proto_又需要指向其类，由此形成一条链。
+### document.ready() 和window.onload的区别？
+document.ready()是jQuery中准备出发的事件，当加载到当前元素就执行了，
+window.onload是整个页面加载之后才执行
+### 闭包是什么？
+闭包是有权限访问另一个函数作用域中的变量的函数，闭包是个函数，而他“记住了周围发生了什么”，表现为由“一个函数”体现定义了“另一个函数”；
+https://wenku.baidu.com/view/8ee1b942a4e9856a561252d380eb6294dc882215.html
