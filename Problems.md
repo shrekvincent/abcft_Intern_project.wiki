@@ -167,5 +167,76 @@ GIF基本上除了GIF动画外不要使用。且动画的话，也更建议用vi
 2.解析css，优先级：浏览器默认设置<用户设置<外部样式<内联样式<html中的样式；
 3.将css和dom合并，构建渲染树（render tree）
 4.布局和绘制，重绘（repaint）和重排（reflow）
+### 15.清除浮动的方法，各有什么特点？
+（1）使用额外标签
+使用额外标签，这也是w3c推荐的方法，这种方法就是在内容的末尾增加一个空标签，例如：
+`<br style="clear:both" />或<div style="clear:both"></div>`
+这种办法通过正价一个HTML元素迫使外部容器撑开，不过这个办法会增加额外的标签使HTML结构看起来不够简洁
+（2）使用overflow属性
+把overflow值设置为hidden或者auto同样可以清理浮动
+这种方法不需要添加额外的标记，但是使用overflow的时候一定要小心，因为它会影响浏览器的表现，另外在ie6中单纯地设置overflow为hidden或者auto并不能有效清除浮动（闭合浮动元素），还要指定“#outer”的一个维度，即要么给它指定一个宽度，要么指定一个高度：
+#outer {
+    overflow: auto;
+    width: 100%;
+}
+(3)使用after伪对象/伪类
+使用after伪类和内容声明在指定的现在内容末尾添加新的内容，经常的做法就是添加一个“点”，因为它比较小不太引人注意，然后我们再利用它来清除浮动（闭合浮动元素），并隐藏这个内容
+#outer:after {
+    content: "";
+    height: 0;
+    visibility: hidden;
+    display: block;
+    clear: both;
+}
+（4）浮动外部元素，float-in-float
+这种方法很简单，就是把“#outer”元素也进行浮动（向左或向右）
+但是这种方法带来的另外一个问题就是和“outer”相邻的下一个元素会受到“#outer”的影响位置会产生变化。
+16.如何居中一个浮动元素？
+方法一：让最外面的层相对定位，left等于50%，然后内部嵌套也使用相对定位且left设为-50%，这样的效果就是内层相对整行为水平居中。
+方法二：使用display：table；
+方法三：直接使用table布局
+css中哪个属性会影响dom读取文档流的顺序? float
+### MVC BFC?
+mvc是模型（model）、试图（view）、控制器（controller）的缩写，一种软件设计典范使用mvc的目的是将m和v的实现代码分离，从而使同一个程序可以使用不同的表现形式。mvc对应html、css、js
+bfc全称“block formatting context”（块级格式化上下文），流体特性:块状水平元素，如div元素，在默认情况下（非浮动、绝对定位等），水平方向会自动填满外部的容器，bfc元素表现原则就是，内部子元素不会影响外部的元素。
+html5增加了一项新功能是自定义数据类型，也就是 data- 自定义属性。
+在html5中我们可以使用以 data- 为前缀来设置我们需要的自定义属性，来进行一些数据的存放。
+position的四个属性详解：static、fixed、absolute、relative
+static，是position属性的默认值，也就是无特殊定位，遵循html定位规则
+fixed，是相对于浏览器窗口进行定位，不随页面的上下翻动而移动，比如固定在页面末端的二维码等
+absolute，它是相对于它的第一个父元素进行定位，如果你想让这个div#demo 里的一个字div#sub相对于#demo定位在#demo定位在右上角的某个地方，应该给#demo相对定位，#sub绝对定位。此时，它的第一个父元素就是 id=demo的div；否则它的父元素就是body，这样它的位置在页面中保持不变，但是随着页面移动会发生变化。
+relative relative 是相对于自己来定位的，相对于其正常位置进行定位。例如：#demo {position: relative; top:-50px;},这时#demo会在相对于它原来的位置上移50px。
+给出一个数据如何去掉重复的项？
+方法一：
+var arr = [1,3,4,54,3,6,7,8,34,3,3]
+var arr = ['a', 'b', 'b', 'c', 'c', 'f', 'f', 'e']
+function removeRepeat(arr) {
+    var i, tmpArr = [];
+    for (i in arr) {
+        if(tmpArr.join(',').indexOf(arr[i]) == -1) {
+            tmpArr.push(arr[i]);
+}
+}
+    return tmpArr;
+}
+var r = (arr.removeRepeat);
+console.log(r);
+方法二：
+Array.prototype.unique = function () {
+    var i,tmpArr = [];
+    for (i in this) {
+        if(typeof this[i]!='function') {
+            if(tmpArr.join(',').indexOf(this[i]) == -1) {
+                tmpArr.push(this[i]);
+}
+}
 
-
+}
+    return tmpArr;
+}
+var arr = ['a','b','d','d','d','f'];
+var r = arr.unique();
+console.log(r);
+js 如何实现继承？
+实现方法：对象冒充，及call（） apply（）
+原型链方法：js中每个对象均有一个隐藏的_protp_属性，一个实例化对象的_proto_属性指向其类的prototype方法，而这个prototype方法又可以被赋值成一个实例化对象，这个对象的_proto_又需要指向其类，由此形成一条链。
