@@ -119,3 +119,11 @@ var str = "abababab";
 console.log(reg.exec(str));
 console.log(reg.exec(str));
 console.log(reg.exec(str));
+
+# JavaScript权威指南
+通过给构造函数的prototype对象赋值，来给Point对象定义方法
+Point.prototype.r = function () {
+  return Math.sqrt(
+    this.x*this.x + this.y*this.y
+);
+}
