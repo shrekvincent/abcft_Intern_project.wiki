@@ -119,6 +119,74 @@ var str = "abababab";
 console.log(reg.exec(str));
 console.log(reg.exec(str));
 console.log(reg.exec(str));
+练习：
+写一个正则表达式，检验字符串首尾是否含有数字？（首或尾含有数字）
+var reg = /^\d|\d$/g;//首或尾
+var reg = /^\d[\s\S]*\d$]/g;//首和尾
+var str = "123abc";
+str.match(reg);
+reg.test(str);
+//
+reg.exec();
+
+//
+var reg = /ab/g;
+var str = "abababab";
+reg.exec();
+console.log(reg.lastIndex(str));
+console.log(reg.exec(str));
+
+//
+var str = "aaaa";
+var reg = /(\w)\1/g;
+//
+var str = "abab";
+var reg = /(\w)\1(\w)\1/g;
+
+//
+var str = "aa";
+console.log(str.replace("a", "b"));//ba，不是正则，只能匹配一个
+
+//
+var str = "aa";
+var reg = /a/g;
+console.log(str.replace(reg, "b"));//bb
+
+//
+倒着匹配输出
+var reg = /(\w)\1(\w)\2/g;
+var str = "aabb";
+console.log(str.replace(reg, "$2$2$1$1"));
+console.log(str.replace(reg, function ($, $1, $2) {
+    return $2 + $2 + $1 + $1;
+}))
+
+
+//
+str.toUpperCase();
+str.toLowerCase();
+
+//
+the-first-name
+theFirstName
+var reg = /-(\w)/g;
+var str = "the-first-name";
+console.log(str.replace(reg, function ($, $1) {
+    return $1.toUpperCase();
+}));
+
+//正向预查
+var str = "abaaaa";
+var str = /a(?=b)/g;
+
+//字符串去重
+var str = "aaabbb";
+var reg = /(\w)\1*/g;
+str.replace(reg, "$1");
+//百度14年
+var str = "10000000000"; //100.000.000;
+var reg = /(?=(\B)(\d{3})+$)/g;
+console.log(str.replace(reg, "."));
 
 # JavaScript权威指南
 通过给构造函数的prototype对象赋值，来给Point对象定义方法
